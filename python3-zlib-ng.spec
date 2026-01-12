@@ -6,7 +6,7 @@ Summary:	Drop-in replacement for zlib and gzip modules using zlib-ng
 Summary(pl.UTF-8):	Zamiennik modułów zlib i gzip wykorzystujący zlib-ng
 Name:		python3-zlib-ng
 Version:	1.0.0
-Release:	1
+Release:	2
 License:	PSF v2
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/zlib-ng/
